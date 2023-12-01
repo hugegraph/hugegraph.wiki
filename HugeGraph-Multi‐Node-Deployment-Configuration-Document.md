@@ -9,6 +9,7 @@ After referring to the [HugeGraph-Server Quick Start](https://hugegraph.apache.o
 - Set the Gremlin ports to `8181, 8182, 8183` sequentially.
 - Ensure no conflicts for Arthas ports on each node.
 - Set the RPC ports to `8091, 8092, 8093` sequentially; these ports are essential for communication between Raft nodes.
+- Download the corresponding configuration files at this [location](https://github.com/hugegraph/hugegraph/releases/tag/tmp).
 
 # A
 
